@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Beautiful - Our Journey</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background Music -->
+    <audio id="bg-music" autoplay loop>
+      <source src="./Music/Preet Re - SirfJatt.Com.mp3" type="audio/mp3" />
+    </audio>
+    <!-- Page 1: Welcome Page -->
+    <div class="page page-welcome active" id="page-welcome">
+      <div class="floating-hearts-bg">
+        <div class="heart-bg heart-1">💖</div>
+        <div class="heart-bg heart-2">💕</div>
+        <div class="heart-bg heart-3">💗</div>
+        <div class="heart-bg heart-4">💝</div>
+        <div class="heart-bg heart-5">💘</div>
+      </div>
+
+      <div class="rose-petals">
+        <div class="petal petal-1">🌹</div>
+        <div class="petal petal-2">🌹</div>
+        <div class="petal petal-3">🌹</div>
+        <div class="petal petal-4">🌹</div>
+        <div class="petal petal-5">🌹</div>
+      </div>
+
+      <div class="welcome-content">
+        <h1 class="birthday-title animated-title">
+          <span class="sparkle">✨</span>
+          Happy Birthday Beautiful!
+          <span class="sparkle">✨</span>
+        </h1>
+        <p class="birthday-subtitle">Another year of your amazing beauty</p>
+        <button
+          class="btn btn--primary btn--lg enter-btn"
+          onclick="goToPage('gallery')"
+        >
+          <span class="btn-text">Click here Moons</span>
+          <span class="btn-heart">💝</span>
+        </button>
+      </div>
+
+      <div class="sparkles">
+        <div class="sparkle-item"></div>
+        <div class="sparkle-item"></div>
+        <div class="sparkle-item"></div>
+        <div class="sparkle-item"></div>
+        <div class="sparkle-item"></div>
+      </div>
+
+      <div class="progress-indicator">
+        <span class="progress-text">1/4</span>
+      </div>
+    </div>
+
+    <!-- Page 2: Photo Gallery -->
+    <div class="page page-gallery hidden" id="page-gallery">
+      <div class="gallery-header">
+        <h2 class="page-title">Beautiful Memories</h2>
+        <div class="floating-hearts">
+          <div class="heart heart-1">💖</div>
+          <div class="heart heart-2">💕</div>
+          <div class="heart heart-3">💗</div>
+          <div class="heart heart-4">💝</div>
+        </div>
+      </div>
+
+      <div class="photo-gallery">
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic1.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beautiful You</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic2.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">My Favorite Smile</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic3.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Forever Gorgeous</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic5.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Sunshine of My Life ☀️</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic6.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beautiful You</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic26.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">My Fav Pic in my Gallery</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic7.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">A Treasure in My Gallery</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic8.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Sweet Angel</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic9.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">My Smile Maker</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic12.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Cute Face</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic13.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Lovely Girl</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic14.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Pagli 🤭</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic15.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Pretty One</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic16.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beauty alert: Handle with care 🌸</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic17.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Lovely Heart</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic19.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Gleaming Eyes</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic20.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beautiful You</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic21.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beautiful You</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic23.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Chulbuli 💕</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic24.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Special Pic</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic25.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Beautiful You</p>
+        </div>
+        <div class="photo-item" data-delay="0">
+          <div class="photo-placeholder photo-1">
+            <img
+              src="./photos/memories/pic27.jpg"
+              alt="Beautiful Memory"
+              class="photo-frame"
+            />
+          </div>
+          <p class="photo-caption">Your first pic on my phone</p>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button class="btn btn--outline nav-btn" onclick="goToPage('welcome')">
+          💖 Back
+        </button>
+        <button class="btn btn--primary nav-btn" onclick="goToPage('timeline')">
+          Oye click me Plzzz 💕
+        </button>
+      </div>
+
+      <div class="progress-indicator">
+        <span class="progress-text">2/4</span>
+      </div>
+    </div>
+
+    <!-- Page 3: Romantic Timeline -->
+    <div class="page page-timeline hidden" id="page-timeline">
+      <div class="timeline-header">
+        <h2 class="page-title">Our Beautiful Journey</h2>
+        <p class="timeline-subtitle">Our Frienship Journey ✨</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <div
+          class="timeline-item"
+          data-year="2017"
+          onclick="openYearModal('2017')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2017</h3>
+            <p class="timeline-description">The year I first talked with you</p>
+            <span class="timeline-note">A serious Innocent girl 💕</span>
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2018"
+          onclick="openYearModal('2018')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2018</h3>
+            <p class="timeline-description">
+              You became my exam partner, my secret keeper, and my closest
+              friend.
+            </p>
+            <span class="timeline-note"
+              >Friendship turned into a bond of trust 💖</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2019"
+          onclick="openYearModal('2019')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2019</h3>
+            <p class="timeline-description">
+              Another year of your amazing presence
+            </p>
+            <span class="timeline-note">Grateful for you 🙏</span>
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2020"
+          onclick="openYearModal('2020')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2020</h3>
+            <p class="timeline-description">
+              Our bond grew stronger, closer than ever before.
+            </p>
+            <span class="timeline-note">Together in every moment 💞</span>
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2021"
+          onclick="openYearModal('2021')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2021</h3>
+            <p class="timeline-description">
+              We cared for each other deeply, spending time and creating
+              memories.
+            </p>
+            <span class="timeline-note"
+              >Closeness filled with warmth and care 🌷</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2022"
+          onclick="openYearModal('2022')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2022</h3>
+            <p class="timeline-description">
+              I got so close to you, but studies created a little distance.
+            </p>
+            <span class="timeline-note"
+              >Distance in miles, but never in heart 💌</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2023"
+          onclick="openYearModal('2023')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2023</h3>
+            <p class="timeline-description">You made everything brighter</p>
+            <span class="timeline-note">Sunshine in human form ☀️</span>
+          </div>
+        </div>
+
+        <div
+          class="timeline-item"
+          data-year="2024"
+          onclick="openYearModal('2024')"
+        >
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2024</h3>
+            <p class="timeline-description">
+              A year of smiles and conversations that felt like sunshine
+              returning.
+            </p>
+            <span class="timeline-note">Forever special 🙏</span>
+          </div>
+        </div>
+
+        <div
+          class="timeline-item timeline-final"
+          data-year="2025"
+          onclick="openYearModal('2025')"
+        >
+          <div class="timeline-dot timeline-dot-special"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-year">2025</h3>
+            <p class="timeline-description">Here's to celebrating you today!</p>
+            <span class="timeline-note">Happy Birthday, Beautiful! 🎂</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button class="btn btn--outline nav-btn" onclick="goToPage('gallery')">
+          💕 Beautiful Memories
+        </button>
+        <button class="btn btn--primary nav-btn" onclick="goToPage('finale')">
+          Celebration Time! 🎉
+        </button>
+      </div>
+
+      <div class="progress-indicator">
+        <span class="progress-text">3/4</span>
+      </div>
+    </div>
+
+    <!-- Page 4: Romantic Finale -->
+    <div class="page page-finale hidden" id="page-finale">
+      <div class="finale-content">
+        <h2 class="finale-title">Happy Birthday Beautiful! 🎂</h2>
+        <p class="finale-message">
+          You deserve all the love and happiness in the world, beautiful.
+        </p>
+
+        <div class="birthday-cake-container">
+          <div class="birthday-cake">🎂</div>
+          <div class="candles-container">
+            <div class="candle" onclick="lightCandle(this)">🕯️</div>
+            <div class="candle" onclick="lightCandle(this)">🕯️</div>
+            <div class="candle" onclick="lightCandle(this)">🕯️</div>
+            <div class="candle" onclick="lightCandle(this)">🕯️</div>
+            <div class="candle" onclick="lightCandle(this)">🕯️</div>
+          </div>
+        </div>
+
+        <div class="romantic-games">
+          <button
+            class="game-btn heart-shower-btn"
+            onclick="createHeartShower()"
+          >
+            <span class="game-icon">💕</span>
+            <span class="game-text">Send Love</span>
+          </button>
+
+          <button class="game-btn petal-storm-btn" onclick="createPetalStorm()">
+            <span class="game-icon">🌹</span>
+            <span class="game-text">Rose Petal Magic</span>
+          </button>
+
+          <button class="game-btn wish-btn" onclick="makeSpecialWish()">
+            <span class="game-icon">🌟</span>
+            <span class="game-text">Make a Wish</span>
+          </button>
+        </div>
+
+        <div class="fireworks-container" id="fireworks-finale">
+          <div class="firework"></div>
+          <div class="firework"></div>
+          <div class="firework"></div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button class="btn btn--outline nav-btn" onclick="goToPage('timeline')">
+          💖 Our Journey
+        </button>
+        <button
+          class="btn btn--secondary nav-btn"
+          onclick="goToPage('welcome')"
+        >
+          Start Over 🎉
+        </button>
+      </div>
+
+      <div class="progress-indicator">
+        <span class="progress-text">4/4</span>
+      </div>
+    </div>
+
+    <!-- Year Modal -->
+    <!-- Year Modal -->
+    <!-- <div class="modal hidden" id="year-modal">
+      <div class="modal-backdrop" onclick="closeYearModal()"></div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modal-year-title">Memories from 2017</h3>
+          <button class="modal-close" onclick="closeYearModal()">✖️</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="year-photos-grid">
+            <div class="year-card">
+              <img src="" alt="Photo" class="year-img" />
+              <p class="year-caption">First beautiful moment</p>
+            </div>
+            <div class="year-card">
+              <img src="" alt="Photo" class="year-img" />
+              <p class="year-caption">Sweet beginning</p>
+            </div>
+            <div class="year-card">
+              <img src="" alt="Photo" class="year-img" />
+              <p class="year-caption">Perfect day</p>
+            </div>
+            <div class="year-card">
+              <img src="" alt="Photo" class="year-img" />
+              <p class="year-caption">Unforgettable smile</p>
+            </div>
+          </div>
+
+          <div class="modal-navigation">
+            <button
+              class="modal-nav-btn"
+              id="prev-year-btn"
+              onclick="navigateYear(-1)"
+            >
+              💕 Previous Year
+            </button>
+            <button
+              class="modal-nav-btn"
+              id="next-year-btn"
+              onclick="navigateYear(1)"
+            >
+              Next Year 💖
+            </button>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <script src="app.js"></script>
+    <script>
+      // Unmute after first click anywhere
+      document.addEventListener(
+        "click",
+        () => {
+          const music = document.getElementById("bg-music");
+          music.muted = false;
+          music.play();
+        },
+        { once: true }
+      );
+    </script>
+  </body>
+</html>
